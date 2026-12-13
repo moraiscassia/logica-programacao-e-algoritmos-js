@@ -1,39 +1,29 @@
-# Exercícios de Lógica de Programação em JavaScript
+# Lógica de programação com JavaScript
 
-Este repositório reúne exercícios resolvidos do livro:
+Soluções dos exercícios de *Lógica de Programação e Algoritmos com JavaScript*, de Edécio Fernando Iepsen (2ª edição, 2022).
 
-**Lógica de Programação e Algoritmos com JavaScript (2ª Edição, 2022)**  
-Autor: *Edécio Fernando Iepsen*
+## Exercícios publicados
 
-📘 O objetivo é praticar os conceitos fundamentais de **lógica de programação e algoritmos**, utilizando a linguagem JavaScript.  
+| Capítulo | Exercício | O que pratiquei |
+| --- | --- | --- |
+| [1 · Introdução](capitulo1) | [Anterior e posterior de um número](capitulo1/exA.html) | Entrada de dados, conversão de texto em número e operações aritméticas |
 
-## Primeiro exercício · setembro de 2025
+Para testar, baixe o arquivo HTML e abra no navegador. Digite **8** e confira se o alerta mostra **7 e 9**.
 
-[Anterior e posterior de um número](capitulo1/exA.html) foi meu ponto de partida para praticar entrada, conversão de texto em número e operações aritméticas. Baixe o arquivo e abra-o no navegador. Ao informar 8, o alerta mostra 7 e 9.
+<details>
+<summary>Roteiro de leitura dos próximos capítulos</summary>
 
-## Roteiro de estudo do livro
-- **Capítulo 1:** Introdução
-- **Capítulo 2:** Integração com HTML 
-- **Capítulo 3:** Construção de Algoritmos com Node.js
-- **Capítulo 4:** Condições
-- **Capítulo 5:** Repetições
-- **Capítulo 6:** Vetores
-- **Capítulo 7:** Strings e Datas
-- **Capítulo 8:** Funções e Eventos
-- **Capítulo 9:** Persistência de Dados com localStorage
-- **Capítulo 10:** Inserir elementos HTML via JavaScript
-- **Capítulo 11:** É muito bom programar...Programe!
-- **Capítulo 12:** Criação de um App: Back-end com Express
-- **Capítulo 13:** Criação de um App: Front-end com React
+- **Capítulo 2** · Integração com HTML
+- **Capítulo 3** · Construção de Algoritmos com Node.js
+- **Capítulo 4** · Condições
+- **Capítulo 5** · Repetições
+- **Capítulo 6** · Vetores
+- **Capítulo 7** · Strings e Datas
+- **Capítulo 8** · Funções e Eventos
+- **Capítulo 9** · Persistência de Dados com localStorage
+- **Capítulo 10** · Inserir elementos HTML via JavaScript
+- **Capítulo 11** · É muito bom programar...Programe!
+- **Capítulo 12** · Criação de um App: Back-end com Express
+- **Capítulo 13** · Criação de um App: Front-end com React
 
-> Os exercícios seguem a ordem dos capítulos do livro, permitindo acompanhar a evolução dos conteúdos.
-
----
-
-## Tecnologias previstas no livro
-- **JavaScript** (execução direta no navegador ou Node.js)  
-- **Node.js**, **Express** e **React** (para capítulos avançados)  
-
----
-
-✍️ **Objetivo pessoal**: reforçar o aprendizado em lógica de programação e consolidar a prática em JavaScript.
+</details>
